@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Explore 500 MAT COURSES premium AI, coding, cybersecurity, dropshipping, trading, design, engineering, business, automation, healthcare, finance, and career courses.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="MAT COURSES Catalog">
+  <meta property="og:description" content="Search and filter 500 premium courses with AI recommendations, certificates, ratings, and progress tracking.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://matcourses.ai/courses.html">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Courses | MAT COURSES</title>
+</head>
+<body data-page="courses">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="page-hero compact-hero section-bleed" aria-labelledby="catalog-title">
+      <div class="container">
+        <p class="eyebrow">Premium catalog</p>
+        <h1 id="catalog-title">Build skills that create freedom, income, and a future no one can take away from you..</h1>
+        <p>Discover 500 AI-recommended courses with certification, instructor support, progress tracking, and monetization-focused projects.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="catalog-toolbar" role="search">
+          <label class="sr-only" for="course-search">Search courses</label>
+          <input id="course-search" type="search" placeholder="Search AI, dropshipping, coding, trading..." autocomplete="off">
+          <select id="course-sort" aria-label="Sort courses">
+            <option value="recommended">Recommended</option>
+            <option value="rating">Highest rated</option>
+            <option value="students">Most students</option>
+            <option value="price-low">Lowest price</option>
+          </select>
+        </div>
+        <details id="courses-list-menu" class="courses-list-menu">
+          <summary>
+            <span>Courses List</span>
+            <strong id="active-course-category">All</strong>
+          </summary>
+          <div id="category-filter" class="chip-row courses-list-options" aria-label="Course categories"></div>
+        </details>
+        <div id="course-results-meta" class="results-meta" aria-live="polite"></div>
+        <div id="course-grid" class="course-grid"></div>
+        <div id="course-empty" class="empty-state" hidden>
+          <h2>No matching courses</h2>
+          <p>Try a broader skill, category, or difficulty level.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>

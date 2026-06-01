@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="MAT COURSES admin dashboard UI for course uploads, video management, revenue analytics, subscriptions, coupons, certificates, and reports.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="Admin Dashboard | MAT COURSES">
+  <meta property="og:description" content="Premium admin management panels for scaling an AI education platform.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://matcourses.ai/admin.html">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Admin | MAT COURSES</title>
+</head>
+<body data-page="admin">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="admin-shell">
+      <div class="admin-header">
+        <div>
+          <p class="eyebrow">Operator console</p>
+          <h1>Scale courses, revenue, students, and AI systems.</h1>
+        </div>
+        <button class="btn btn-primary" type="button">Upload Course</button>
+      </div>
+      <div class="dashboard-grid">
+        <article class="stat-card"><span>Monthly revenue</span><strong>$842K</strong><small>+31% net expansion</small></article>
+        <article class="stat-card"><span>Active subscriptions</span><strong>41.2K</strong><small>AI Elite growing fastest</small></article>
+        <article class="stat-card"><span>Course uploads</span><strong>86</strong><small>12 pending review</small></article>
+        <article class="stat-card"><span>Support SLA</span><strong>98.8%</strong><small>enterprise-ready</small></article>
+      </div>
+      <div class="admin-grid">
+        <section class="dashboard-panel">
+          <h2>Course Operations</h2>
+          <div class="admin-actions">
+            <button type="button">Upload videos</button>
+            <button type="button">Manage instructors</button>
+            <button type="button">Approve certificates</button>
+            <button type="button">Publish notifications</button>
+          </div>
+        </section>
+        <section class="dashboard-panel">
+          <h2>Revenue Systems</h2>
+          <div class="admin-actions">
+            <button type="button">Create coupon</button>
+            <button type="button">Review subscriptions</button>
+            <button type="button">Affiliate payouts</button>
+            <button type="button">Refund workflow</button>
+          </div>
+        </section>
+      </div>
+      <section class="dashboard-panel free-pass-panel" aria-labelledby="free-pass-title">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Access control</p>
+            <h2 id="free-pass-title">Admin free pass</h2>
+          </div>
+          <span class="badge">No payment required</span>
+        </div>
+        <div class="free-pass-grid">
+          <form id="free-pass-form" class="auth-form free-pass-form" novalidate>
+            <div class="field-group">
+              <label for="free-pass-name">Learner name</label>
+              <input id="free-pass-name" type="text" autocomplete="name" placeholder="Example: Maria Stone">
+            </div>
+            <div class="field-group">
+              <label for="free-pass-email">Free pass login email</label>
+              <input id="free-pass-email" type="email" autocomplete="email" required placeholder="learner@example.com">
+            </div>
+            <div class="field-group">
+              <label for="free-pass-password">Free pass password</label>
+              <input id="free-pass-password" type="text" autocomplete="off" minlength="8" placeholder="Leave blank to generate">
+              <p class="field-hint">The learner will use this email and password on the normal Login page.</p>
+            </div>
+            <button class="btn btn-primary" type="submit">Create Free Pass</button>
+            <p class="form-message" role="status"></p>
+          </form>
+          <div class="free-pass-output" aria-live="polite">
+            <h3>Issued credentials</h3>
+            <p>Create or update a pass and the login details will appear here once. Store them securely before leaving this page.</p>
+            <div id="free-pass-credentials" class="credential-card" hidden></div>
+          </div>
+        </div>
+        <div id="free-pass-list" class="data-table compact-data-table" role="table" aria-label="Free pass accounts">
+          <div role="row"><strong>Name</strong><strong>Email</strong><strong>Status</strong><strong>Issued</strong><strong>Last login</strong></div>
+        </div>
+      </section>
+      <section class="dashboard-panel">
+        <div class="panel-head">
+          <div><p class="eyebrow">Management</p><h2>Student and subscription table</h2></div>
+          <button class="btn btn-secondary" type="button">Export Report</button>
+        </div>
+        <div class="data-table" role="table" aria-label="Students table">
+          <div role="row"><strong>Name</strong><strong>Plan</strong><strong>Progress</strong><strong>Status</strong><strong>Revenue</strong></div>
+          <div role="row"><span>Amina West</span><span>AI Elite</span><span>82%</span><span>Active</span><span>$588</span></div>
+          <div role="row"><span>David Chen</span><span>Professional</span><span>64%</span><span>Active</span><span>$228</span></div>
+          <div role="row"><span>Northstar Team</span><span>Enterprise</span><span>91%</span><span>Contract</span><span>$18,400</span></div>
+          <div role="row"><span>Leo Martins</span><span>Lifetime</span><span>48%</span><span>Active</span><span>$999</span></div>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

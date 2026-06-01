@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="MAT COURSES student dashboard with enrolled courses, analytics, achievements, certificates, recommendations, and productivity planning.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="Student Dashboard | MAT COURSES">
+  <meta property="og:description" content="Track progress, streaks, certificates, recommendations, and learning analytics.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://matcourses.ai/dashboard.html">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Dashboard | MAT COURSES</title>
+</head>
+<body data-page="dashboard">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="dashboard-shell">
+      <aside class="dashboard-sidebar" aria-label="Dashboard navigation">
+        <a href="#overview" class="is-active">Overview</a>
+        <a href="#courses">Courses</a>
+        <a href="#analytics">Analytics</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#achievements">Achievements</a>
+      </aside>
+      <div class="dashboard-main">
+        <section id="overview" class="dashboard-hero">
+          <div>
+            <p class="eyebrow">Welcome back</p>
+            <h1>Command your learning day.</h1>
+            <p>Your AI plan prioritizes one deep lesson, one practice sprint, and one portfolio milestone.</p>
+          </div>
+          <div class="streak-card" aria-label="Study streak">
+            <strong>28</strong>
+            <span>day streak</span>
+          </div>
+        </section>
+        <section id="analytics" class="dashboard-grid" aria-label="Learning analytics">
+          <article class="stat-card"><span>Weekly focus</span><strong>18.5h</strong><small>+24% vs last week</small></article>
+          <article class="stat-card"><span>AI sessions</span><strong>74</strong><small>Homework, quiz, notes</small></article>
+          <article class="stat-card"><span>Certificates</span><strong>12</strong><small>4 enterprise-ready</small></article>
+          <article class="stat-card"><span>Skill ROI</span><strong>91%</strong><small>portfolio alignment</small></article>
+        </section>
+        <section class="section-in-dashboard" id="courses">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Enrolled</p>
+              <h2>Continue learning</h2>
+            </div>
+            <a class="btn btn-secondary" href="courses.html">Find Courses</a>
+          </div>
+          <div id="dashboard-courses" class="course-grid compact-grid"></div>
+        </section>
+        <section class="dashboard-two-col">
+          <article class="dashboard-panel" id="achievements">
+            <h2>Achievements</h2>
+            <div id="achievement-list" class="achievement-list"></div>
+          </article>
+          <article class="dashboard-panel" id="certificates">
+            <h2>Certificates</h2>
+            <div class="certificate-preview">
+              <span class="cert-seal">MC</span>
+              <strong>AI Automation Systems</strong>
+              <p>Credential ID MAT-AI-2026-0092</p>
+            </div>
+            <button class="btn btn-secondary" type="button">Download Certificate</button>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

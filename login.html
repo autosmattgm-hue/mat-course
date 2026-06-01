@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Sign in to MAT COURSES with secure authentication, password recovery, OTP verification, and social login UI.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="Login | MAT COURSES">
+  <meta property="og:description" content="Access your courses, AI teacher, dashboard, certificates, and saved learning history.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://matcourses.ai/login.html">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Login | MAT COURSES</title>
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="auth-shell section-bleed" aria-labelledby="login-title">
+      <div class="auth-art">
+        <p class="eyebrow">Secure access</p>
+        <h1 id="login-title">Return to your AI learning command center.</h1>
+        <p>Session-ready UI with social sign-in, recovery flow, OTP verification, and device-aware account surfaces.</p>
+      </div>
+      <div class="auth-panel">
+        <div class="auth-tabs" role="tablist" aria-label="Authentication options">
+          <button class="is-active" data-auth-tab="login" type="button">Login</button>
+          <button data-auth-tab="forgot" type="button">Forgot</button>
+          <button data-auth-tab="otp" type="button">OTP</button>
+        </div>
+        <form id="login-form" class="auth-form" data-auth-panel="login" novalidate>
+          <button class="social-button" type="button">Continue with Google</button>
+          <button class="social-button" type="button">Continue with GitHub</button>
+          <div class="field-group">
+            <label for="login-email">Email or free login</label>
+            <input id="login-email" type="text" autocomplete="username" required>
+          </div>
+          <div class="field-group">
+            <label for="login-password">Password</label>
+            <input id="login-password" type="password" autocomplete="current-password" required>
+          </div>
+          <label class="check-row"><input type="checkbox"> Keep this device signed in</label>
+          <button class="btn btn-primary" type="submit">Login</button>
+          <p class="form-message" role="status"></p>
+        </form>
+        <form class="auth-form" data-auth-panel="forgot" hidden novalidate>
+          <div class="field-group">
+            <label for="forgot-email">Recovery email</label>
+            <input id="forgot-email" type="email" autocomplete="email" required>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Reset Link</button>
+          <p class="form-message" role="status"></p>
+        </form>
+        <form class="auth-form" data-auth-panel="otp" hidden novalidate>
+          <div class="otp-grid" aria-label="OTP code">
+            <input maxlength="1" inputmode="numeric" aria-label="Digit 1">
+            <input maxlength="1" inputmode="numeric" aria-label="Digit 2">
+            <input maxlength="1" inputmode="numeric" aria-label="Digit 3">
+            <input maxlength="1" inputmode="numeric" aria-label="Digit 4">
+            <input maxlength="1" inputmode="numeric" aria-label="Digit 5">
+            <input maxlength="1" inputmode="numeric" aria-label="Digit 6">
+          </div>
+          <button class="btn btn-primary" type="submit">Verify Code</button>
+          <p class="form-message" role="status"></p>
+        </form>
+        <p class="auth-switch">New to MAT COURSES? <a href="signup.html">Create account</a></p>
+        <p class="auth-switch">Platform operator? <a href="admin-login.html">Admin login</a></p>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

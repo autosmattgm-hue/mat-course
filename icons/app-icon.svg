@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MAT COURSES app icon">
+  <defs>
+    <linearGradient id="app" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#32e4ff"/>
+      <stop offset="0.45" stop-color="#a77dff"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#07080d"/>
+  <path d="M96 360 184 124l58 148 58-148 116 236h-74l-28-62H198l-28 62H96Z" fill="url(#app)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#43f29a" stroke-opacity="0.55" stroke-width="18"/>
+  <circle cx="256" cy="256" r="112" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="10"/>
+</svg>

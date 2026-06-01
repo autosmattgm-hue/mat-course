@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="MAT COURSES cinematic course watching experience with AI explanations, notes, quizzes, comments, downloads, and lesson tracking.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="Watch Course | MAT COURSES">
+  <meta property="og:description" content="A premium learning player with lesson sidebar, AI teacher, notes, discussions, and smart navigation.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://matcourses.ai/watch-course.html">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Watch Course | MAT COURSES</title>
+</head>
+<body data-page="watch-course">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="watch-shell" aria-labelledby="watch-title">
+      <div class="watch-header">
+        <p class="eyebrow">Now watching</p>
+        <h1 id="watch-title">AI Automation Systems - Neural Workflow Design</h1>
+        <p id="watch-subtitle" class="watch-subtitle">Expert-led full course loaded inside MAT COURSES.</p>
+      </div>
+      <div class="watch-layout">
+        <section class="player-panel" aria-label="Course video player">
+          <div id="video-stage" class="video-stage" tabindex="0" role="application" aria-label="Cinematic lesson player">
+            <div id="course-video-embed" class="course-video-embed" aria-live="polite"></div>
+          </div>
+          <div class="player-controls embedded-controls">
+            <button id="mark-watched" class="btn btn-secondary" type="button">Mark Watched</button>
+            <button id="save-video-progress" class="btn btn-secondary" type="button">Save Progress</button>
+            <div class="progress-track" aria-label="Lesson progress"><span id="video-progress"></span></div>
+            <span id="source-label" class="source-label">Source Verified</span>
+          </div>
+          <div id="video-source-card" class="video-source-card" aria-live="polite"></div>
+          <div class="lesson-tabs" role="tablist" aria-label="Lesson resources">
+            <button class="is-active" data-watch-tab="notes" type="button">Notes</button>
+            <button data-watch-tab="quiz" type="button">Quiz</button>
+            <button data-watch-tab="discussion" type="button">Discussion</button>
+            <button data-watch-tab="files" type="button">Files</button>
+          </div>
+          <div id="watch-tab-panel" class="watch-tab-panel"></div>
+          <section id="assessment-panel" class="assessment-panel" aria-labelledby="assessment-title"></section>
+        </section>
+        <aside class="lesson-sidebar" aria-label="Course lessons">
+          <div class="panel-head">
+            <div><p class="eyebrow">Lesson path</p><h2>Course Content</h2></div>
+            <span class="progress-pill">42%</span>
+          </div>
+          <div id="lesson-list" class="lesson-list"></div>
+        </aside>
+        <aside class="watch-ai" aria-label="AI teacher for this lesson">
+          <h2>AI Teacher</h2>
+          <p>Ask for a simpler explanation, examples, summary, or practice challenge from the current timestamp.</p>
+          <div id="watch-ai-output" class="mini-ai-output">Ready to explain neural workflow design.</div>
+          <button id="explain-lesson" class="btn btn-primary" type="button">Explain This</button>
+          <button id="generate-quiz" class="btn btn-secondary" type="button">Generate Quiz</button>
+          <button id="speak-watch-ai" class="btn btn-secondary" type="button">Speak Answer</button>
+          <button id="stop-watch-ai" class="btn btn-secondary" type="button">Stop Voice</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/watch.js"></script>
+</body>
+</html>

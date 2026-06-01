@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Meet the MAT COURSES AI Teacher for homework help, coding lessons, exam prep, flashcards, summaries, plans, and motivational coaching.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="AI Teacher | MAT COURSES">
+  <meta property="og:description" content="A futuristic tutor interface with lesson suggestions, quick prompts, study tools, and conversation history.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://matcourses.ai/ai-teacher.html">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>AI Teacher | MAT COURSES</title>
+</head>
+<body data-page="ai-teacher">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particle-field" aria-hidden="true"></canvas>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="ai-teacher-room section-bleed" aria-labelledby="ai-title">
+      <div class="ai-room-shell">
+        <header class="ai-room-header">
+          <div class="ai-title-block">
+            <p class="eyebrow">AI Teacher Studio</p>
+            <h1 id="ai-title">Live lesson room</h1>
+            <div class="ai-room-metrics" aria-label="AI teacher capabilities">
+              <span>Whiteboard</span>
+              <span>Voice</span>
+              <span>Practice</span>
+              <span>Planning</span>
+            </div>
+          </div>
+          <div class="ai-status-panel" aria-label="AI teacher status">
+            <div class="ai-portrait"><span></span></div>
+            <div>
+              <strong>MAT Neural Teacher</strong>
+              <p>Online | classroom mode</p>
+            </div>
+            <div class="signal-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          </div>
+        </header>
+        <div class="ai-workspace">
+        <aside class="ai-tools" aria-label="AI study tools">
+          <h2>Study Modes</h2>
+          <button class="tool-card is-active" data-ai-mode="coach">Study Coach</button>
+          <button class="tool-card" data-ai-mode="quiz">Quiz Generator</button>
+          <button class="tool-card" data-ai-mode="flashcards">Flashcards</button>
+          <button class="tool-card" data-ai-mode="planner">Learning Planner</button>
+          <button class="tool-card" data-ai-mode="coding">Coding Teacher</button>
+          <button class="tool-card" data-ai-mode="business">Business Mentor</button>
+          <button class="tool-card" data-ai-mode="math">Math Tutor</button>
+          <button class="tool-card" data-ai-mode="trading">Trading Mentor</button>
+          <button class="tool-card" data-ai-mode="socratic">Socratic Coach</button>
+          <button class="tool-card" data-ai-mode="exam">Exam Prep</button>
+          <button class="tool-card" data-ai-mode="homework">Homework Solver</button>
+          <button class="tool-card" data-ai-mode="interview">Interview Prep</button>
+        </aside>
+        <section class="ai-chat-panel" aria-labelledby="chat-title">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Conversation</p>
+              <h2 id="chat-title">AI lesson room</h2>
+            </div>
+            <div class="panel-actions" aria-label="AI voice controls">
+              <button id="voice-toggle" class="btn btn-secondary voice-control" type="button">Voice Off</button>
+              <button id="speak-last" class="btn btn-secondary voice-control" type="button">Speak Last</button>
+              <button id="stop-voice" class="btn btn-secondary voice-control" type="button">Stop</button>
+              <button id="clear-ai-history" class="btn btn-secondary voice-control" type="button" aria-label="Clear AI history">Reset</button>
+            </div>
+          </div>
+          <div id="ai-page-messages" class="chat-messages" aria-live="polite"></div>
+          <div class="quick-prompts" aria-label="Quick prompts">
+            <button type="button" data-prompt="Create a 7-day plan for learning AI automation.">7-day plan</button>
+            <button type="button" data-prompt="Quiz me on cybersecurity fundamentals.">Quiz me</button>
+            <button type="button" data-prompt="Explain full stack deployment like a mentor.">Explain deployment</button>
+          </div>
+          <form id="ai-page-form" class="chat-form">
+            <label class="sr-only" for="ai-page-input">Message AI teacher</label>
+            <input id="ai-page-input" type="text" placeholder="Ask for help with any course, skill, or assignment..." autocomplete="off">
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </section>
+        <section class="ai-whiteboard-panel" aria-labelledby="whiteboard-title">
+          <div class="whiteboard-toolbar">
+            <div>
+              <p class="eyebrow">Live teaching board</p>
+              <h2 id="whiteboard-title">MAT Whiteboard</h2>
+            </div>
+            <div class="panel-actions">
+              <button id="write-last-board" class="btn btn-secondary voice-control" type="button">Write Last</button>
+              <button id="speak-board" class="btn btn-secondary voice-control" type="button">Speak Board</button>
+              <button id="clear-board" class="btn btn-secondary voice-control" type="button">Clear</button>
+            </div>
+          </div>
+          <div class="real-whiteboard" aria-label="Classroom whiteboard">
+            <span class="board-corner board-corner-top-left" aria-hidden="true"></span>
+            <span class="board-corner board-corner-top-right" aria-hidden="true"></span>
+            <span class="board-corner board-corner-bottom-left" aria-hidden="true"></span>
+            <span class="board-corner board-corner-bottom-right" aria-hidden="true"></span>
+            <div id="whiteboard-surface" class="whiteboard-surface" aria-live="polite">
+              <pre id="whiteboard-content">Ask MAT Teacher a question and the full explanation will be written here like a live classroom board.</pre>
+              <span id="whiteboard-cursor" class="whiteboard-cursor" aria-hidden="true"></span>
+            </div>
+            <div class="whiteboard-tray" aria-hidden="true">
+              <span class="marker marker-black"></span>
+              <span class="marker marker-blue"></span>
+              <span class="marker marker-red"></span>
+              <span class="marker marker-green"></span>
+              <span class="board-eraser"></span>
+            </div>
+          </div>
+          <div class="whiteboard-footer">
+            <span id="whiteboard-status">Ready to teach</span>
+            <span>Voice and board sync enabled</span>
+          </div>
+        </section>
+        <aside class="lesson-suggestions" aria-label="AI lesson suggestions">
+          <h2>Smart Suggestions</h2>
+          <div id="ai-suggestions"></div>
+        </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ai-teacher.js"></script>
+</body>
+</html>

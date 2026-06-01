@@ -1,0 +1,17 @@
+{
+  "accounts": [
+    {
+      "id": "f536e1df-6e9a-4ccf-b681-d94d153385df",
+      "name": "mat autos",
+      "email": "autosmattgm@gmail.com",
+      "passwordHash": "pbkdf2_sha256$120000$4b37a6fe4abecb3218c27df9812709a8$221fb635266ba613f5806b823a5c85da03fb129fd3688c5360bfd10608060a59",
+      "plan": "Admin Free Pass",
+      "status": "active",
+      "comped": true,
+      "issuedBy": "admin@matcourses.ai",
+      "issuedAt": "2026-05-31T18:04:40.349Z",
+      "updatedAt": "2026-05-31T18:04:40.349Z",
+      "lastLoginAt": "2026-05-31T18:05:38.662Z"
+    }
+  ]
+}
